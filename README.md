@@ -18,10 +18,15 @@ This project is a Next.js application for parsing and visualizing Terraform logs
     ```bash
     npm install
     ```
-2.  **Run in development mode:**
+2.  **Run**
+    ```bash
+     npm install cross-env --save-dev    
+    ```
+3.  **Run in development mode:**
     ```bash
     npm run build
     ```
+    
     The application will be available at `http://localhost:3000`.
 
 ## Docker
